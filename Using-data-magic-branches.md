@@ -1,1 +1,0 @@
-This is the page explaining how to use data magic branches
