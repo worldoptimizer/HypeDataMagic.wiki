@@ -1,6 +1,6 @@
 ### How to assign data branches:
 
-For this example, we will be using the following data. If you don't know how to set data with Hype Data Magic please read more about and follow the [getting started guide](https://github.com/worldoptimizer/HypeDataMagic).
+If you don't know how to set data with Hype Data Magic please read and follow the [getting started guide](https://github.com/worldoptimizer/HypeDataMagic). For this example, we will be using the following data:
 
 ```javascript
 HypeDataMagic.setData{
@@ -17,21 +17,21 @@ HypeDataMagic.setData{
 });
 ```
 
-This example will show us how the data-magic-branch attribute. 
+This example assumes you are familiar with assign ing `data-magic-key` and grouping rectangles in Tumult Hype. Now we will explore the possiilities when using the `data-magic-branch` option.
 
 ![Hype-Data-Magic-Documentation16](data-magic-branch.assets/Hype-Data-Magic-Documentation16.png)
 
-1. Create a group from some `data-magic-key` rectangles and create a group from them. Select the group on stage and goto the **Identity** panel
-2. Assign the `data-magic-key` and set it to  `items[0]`. 
+1. Create a group from some `data-magic-key` rectangles. Select the group on stage and goto the **Identity** panel
+2. Assign the `data-magic-branch` to the group set it to  `items[0]`. 
 
-This setting will now allow rectangles in the group to inherit the branch.
+This setting will now allow all nested rectangles in the group to inherit the branch.
 
 ![Hype-Data-Magic-Documentation15](data-magic-branch.assets/Hype-Data-Magic-Documentation15.png)
 
-1. Enter the group and select the rectangle on stage and goto the **Identity** panel
+1. Enter the group and select the first rectangle on stage and goto the **Identity** panel
 2. Set the `data-magic-key` to the remainder missing after the `data-magic-branch` we set previously on the group. Meaning the full key would have been `items[0].location` so after splitting it into a branch `items[0]` the remainder would be `location`
 
-Repeat the step for the other rectangle and duplicated the group and position it below. The lower group now only need to be changed using the `data-magic-branch`  to `items[1]` and it will display the data of the second branch. This option allows you to simplify assinig data and it allows to update many nested rectangle by updating only the `data-magic-branch` on the surrounding group <sup>1</sup>.
+Repeat the step for the other rectangle and duplicated the group and position it below. The lower group now only need to be changed using the `data-magic-branch`  to `items[1]` and it will display the data of the second data branch. Having this option allows you to simplify assinig data and to update many nested rectangle by updating only the `data-magic-branch` on the surrounding group <sup>1</sup>.
 
 ---
 
