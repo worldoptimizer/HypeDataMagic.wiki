@@ -22,7 +22,7 @@ The data-magic-branch follow the same logic as the data-magic-key but would have
 
 ## Unresolvable data branches or properties
 
-First off, the nested  property acessor notations can be nested to an abitrary depths given the data returns a value (something else the `null` or `undefined`).
+First off, the nested  property acessor notations can be nested to an abitrary depths given the data resolves and returns a value.
 
 If you reference a `data-magic-key` or `data-magic-branch`  can't resolve it will return `null` and trigger an `DataMagicUnload` on the corresponding `data-magic-handler` (defaults to `text` and that handler for example would reset the innerHTML).
 
