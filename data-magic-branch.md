@@ -19,14 +19,14 @@ HypeDataMagic.setData{
 
 This example assumes you are familiar with assign ing `data-magic-key` and grouping rectangles in Tumult Hype. Now we will explore the possiilities when using the `data-magic-branch` option.
 
-![Hype-Data-Magic-Documentation16](data-magic-branch.assets/Hype-Data-Magic-Documentation16.png)
+![Hype-Data-Magic-Documentation16](https://raw.githubusercontent.com/wiki/worldoptimizer/HypeDataMagic/data-magic-branch.assets/Hype-Data-Magic-Documentation16.png)
 
 1. Create a group from some `data-magic-key` rectangles. Select the group on stage and goto the **Identity** panel
 2. Assign the `data-magic-branch` to the group set it to  `items[0]`. 
 
 This setting will now allow all nested rectangles in the group to inherit the branch.
 
-![Hype-Data-Magic-Documentation15](data-magic-branch.assets/Hype-Data-Magic-Documentation15.png)
+![Hype-Data-Magic-Documentation15](https://raw.githubusercontent.com/wiki/worldoptimizer/HypeDataMagic/data-magic-branch.assets/Hype-Data-Magic-Documentation15.png)
 
 1. Enter the group and select the first rectangle on stage and goto the **Identity** panel
 2. Set the `data-magic-key` to the remainder missing after the `data-magic-branch` we set previously on the group. Meaning the full key would have been `items[0].location` so after splitting it into a branch `items[0]` the remainder would be `location`
