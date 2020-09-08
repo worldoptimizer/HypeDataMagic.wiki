@@ -1,7 +1,7 @@
 If you don't know how to set data with Hype Data Magic please read and follow the [getting started guide](https://github.com/worldoptimizer/HypeDataMagic). For this example, we will be using the following data:
 
 ```javascript
-HypeDataMagic.setData{
+HypeDataMagic.setData({
 	items: [
 		{
 			location: 'Berlin',
