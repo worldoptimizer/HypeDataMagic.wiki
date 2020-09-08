@@ -9,6 +9,6 @@
 ---
 
 **Advanced Topics**
-* [[Ovveride default behavior]]
+* [[Overide default behavior]]
 
 ​	
