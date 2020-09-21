@@ -6,7 +6,7 @@ You can extend Hype Data Magic by adding additional handlers. The handlers have 
 | ---------------------------- | ------------------------------------------------------------ |
 | `DataMagicPrepareForDisplay` | This event is the default event and is fired the moment the element is prepared for display along the regular `HypePrepareForDisplay` |
 | `DataMagicLoad`              | This event is fired when the scene loads and is the perfect place to launch timelines or do anything you would traditionally do in `HypeSceneLoad` |
-| `DataMagicUnload`            | This event is fired along `HypeSceneUnload` but if defined also when a data handler is refreshed or updated in the IDE to clean up after itself |
+| `DataMagicUnload`            | This event is fired along `HypeSceneUnload` but if defined also when a data handler is refreshed or updated in the IDE to clean up after itself. If you don't define this handler it defaults to resetting the innerHTML to an empty string. |
 
 Apart of these two events there is a special event:
 
@@ -57,4 +57,22 @@ HypeDataMagic.addDataHandler('NAME', {
 });
 ```
 
-Here is a handler example using a subset of these callbacks to implement a fictional Lottie player:
+Here is a handler example using a subset of these callbacks to implement a fictional background color based on data called `sustainability`:
+
+``` javascript
+HypeDataMagic.addDataHandler('sustainability', {
+	DataMagicPrepareForDisplay: function (hypeDocument, element, event){
+		if (event.data){
+      if (event.data > 0) { 
+	      element.style.setProperty('background-color', 'green', 'important');
+      } else {
+        element.style.setProperty('background-color', 'red', 'important');
+      }
+	  }
+	},
+	DataMagicUnload: function (hypeDocument, element, event){
+       element.style.removeProperty ('background-color');
+	}
+});
+```
+
