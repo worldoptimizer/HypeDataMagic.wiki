@@ -30,9 +30,11 @@ Here is a simple handler to window dress number using German euro currency notat
 
 ``` javascript
 HypeDataMagic.addDataHandler('euro', function(hypeDocument, element, event){
-	if (event.data && event.data!==element.innerHTML){
-     element.innerHTML = new Intl.NumberFormat('de-DE', { style: 'currency', currency: 'EUR' }).format(event.data))  
-  }
+	if (event.data) {
+		if (element.innerHTML != event.data) {
+			element.innerHTML = new Intl.NumberFormat('de-DE', { style: 'currency', currency: 'EUR' }).format(event.data);  
+		}
+	}
 });
 ```
 
