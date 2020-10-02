@@ -4,7 +4,7 @@ First off it is important to know that Hype (intentionally) breaks complex JavaS
 
 ![CleanShot 2020-10-03 at 01.08.13@2x](How-to-add-your-own-data-handler.assets/HeadHTML.png)
 
-<sup>As you can see the order ist ①`HypeDataMagic.min.js` (in this case from the CDN) and then ②`AdditionalDataHandler.js`</sup>
+<sup>As you can see the order is first`HypeDataMagic.min.js`①  (in this case from the CDN) and then secondly`AdditionalDataHandler.js`② (from our resources folder)</sup>
 
 Here is the code section if you want to copy & paste it given your using the same file name for your  `AdditionalDataHandler.js`
 
