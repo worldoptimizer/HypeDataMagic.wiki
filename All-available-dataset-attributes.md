@@ -14,7 +14,7 @@ To retrieves a nested data property just set  `data-magic-key` to the **data bra
 
 To retrieve a nested array data property just set  `data-magic-key` to the **data branch** seperated by dots, use square brackets surrounding including the array branch **index**  and end with the **property name**.  Note that the array index always begins counting at `0` (*example:* `product[0].price` or `produc[1].price` *given an array of products*).
 
-To see an example please visit the [getting started guide](https://github.com/worldoptimizer/HypeDataMagic).
+To see an example please visit the [getting started guide](https://github.com/worldoptimizer/HypeDataMagic#getting-started-guide).
 
 ## data-magic-branch
 
