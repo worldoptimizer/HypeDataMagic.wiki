@@ -1,10 +1,10 @@
 ## Preparation
 
-First off it is important to know that Hype (intentionally) breaks complex JavaScript you add in your Head HTML as long as you're in the IDE. As we want to enjoy live previews for our additional or custom data handlers the best approach is to add them into an external source file. This is done by creating a file like `AdditionalDataHandler.js` with your favorite text editor and then dragging it into the resource library. This will automatically link it into your HeadHTML. As we want it to link after loading `HypeDataMagic.min.js` make sure the order is set accordingly. If not an easy hint is to copy & paste the script code of your `AdditionalDataHandler.js` Hype included in Head HTML, then disable the "include in document `<head>`" option and paste it in manually. It should look something like the following screenshot once you are done.
+First off it is important to know that Hype (intentionally) breaks complex JavaScript you add in your Head HTML as long as you're in the IDE. As we want to enjoy live previews for our additional or custom data handlers the best approach is to add them into an external source file. This is done by creating a file like `AdditionalHandler.js` with your favorite text editor and then dragging it into the resource library. This will automatically link it into your HeadHTML. As we want it to link after loading `HypeDataMagic.min.js` make sure the order is set accordingly. If not an easy hint is to copy & paste the script code of your `AdditionalHandler.js` Hype included in Head HTML, then disable the "include in document `<head>`" option and paste it in manually. It should look something like the following screenshot once you are done.
 
 ![CleanShot 2020-10-03 at 01.08.13@2x](How-to-add-your-own-data-handler.assets/HeadHTML.png)
 
-<sup>As you can see the order is first`HypeDataMagic.min.js`①  (from the CDN) and then secondly`AdditionalDataHandler.js`② (from our resources folder)</sup>
+<sup>As you can see the order is first`HypeDataMagic.min.js`①  (from the CDN) and then secondly`AdditionalHandler.js`② (from our resources folder)</sup>
 
 Here is the code section if you want to copy & paste it. Please adjust `AdditionalDataHandler.js`  to match your filename.
 
