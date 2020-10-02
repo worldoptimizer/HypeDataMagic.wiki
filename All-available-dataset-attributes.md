@@ -18,13 +18,11 @@ To see an example please visit the [getting started guide](https://github.com/wo
 
 ## data-magic-branch
 
-The data-magic-branch follow the same logic as the data-magic-key but would have to end in a **object** or an **array** to make sense (*example:* `product[0]` or `product[1]` *given an array of products*). To see an example please visit [[data-magic-branch]].
+The data-magic-branch follow the same logic as the data-magic-key but would have to end in a **object** or an **array** to make sense (*example:* `product[0]` or `product[1]` *given an array of products*). To see an example please visit [[How to use data magic branches]].
 
 ## Unresolvable data branches or properties
 
-First off, the nested  property acessor notations can be nested to an abitrary depths given the data resolves and returns a value.
-
-If you reference a `data-magic-key` or `data-magic-branch`  can't resolve it will return `null` and trigger an `DataMagicUnload` on the corresponding `data-magic-handler` (defaults to `text` and that handler for example would reset the innerHTML).
+First off, the nested  property acessor notations can be nested to an abitrary depths given the data resolves and returns a value. If you reference a `data-magic-key` or `data-magic-branch`  that wount't resolve it will return `null` and trigger an `DataMagicUnload` on the corresponding `data-magic-handler` (defaults to `text` and that handler for example would reset the innerHTML).
 
 ---
 
