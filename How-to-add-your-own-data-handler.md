@@ -6,7 +6,7 @@ First off it is important to know that Hype (intentionally) breaks complex JavaS
 
 <sup>As you can see the order is first`HypeDataMagic.min.js`①  (from the CDN) and then secondly`AdditionalHandler.js`② (from our resources folder)</sup>
 
-Here is the code section if you want to copy & paste it. Please adjust `AdditionalDataHandler.js`  to match your filename.
+Here is the code section if you want to copy & paste it. Please adjust `AdditionalHandler.js`  to match your filename.
 
 ```html
 <script src="https://cdn.jsdelivr.net/gh/worldoptimizer/HypeDataMagic/HypeDataMagic.min.js"></script>
