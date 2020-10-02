@@ -10,7 +10,7 @@ Here is the code section if you want to copy & paste it. Please adjust `Addition
 
 ```html
 <script src="https://cdn.jsdelivr.net/gh/worldoptimizer/HypeDataMagic/HypeDataMagic.min.js"></script>
-	<script type="text/javascript" src="${resourcesFolderName}/AdditionalHandler.js"></script>	
+<script type="text/javascript" src="${resourcesFolderName}/AdditionalHandler.js"></script>	
 ```
 
 
