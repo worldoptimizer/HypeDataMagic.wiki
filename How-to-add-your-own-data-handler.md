@@ -1,3 +1,20 @@
+## Preparation
+
+First off it is important to know that Hype (intentionally) breaks complex JavaScript you add in your Head HTML as long as you're in the IDE. As we want to enjoy live preview for our additional or custom data handler the best approach is to add them into an external source file. This is done by creating a file like `AdditionalDataHandler.js` with your favorite text editor and then dragging it into the resource library. This will automatically link it into your HeadHTML. As we want it to link after loading `HypeDataMagic.min.js` make sure the order is set accordingly. If not an easy hint is to copy & paste the script code of your `AdditionalDataHandler.js` Hype included in Head HTML, then disable the "include in document `<head>`" option and paste it in manually. It should look something like the following screenshot once you are done.
+
+![CleanShot 2020-10-03 at 01.08.13@2x](How-to-add-your-own-data-handler.assets/HeadHTML.png)
+
+<sup>As you can see the order ist ①`HypeDataMagic.min.js` (in this case from the CDN) and then ②`AdditionalDataHandler.js`</sup>
+
+Here is the code section if you want to copy & paste it given your using the same file name for your  `AdditionalDataHandler.js`
+
+```html
+<script src="https://cdn.jsdelivr.net/gh/worldoptimizer/HypeDataMagic/HypeDataMagic.min.js"></script>
+	<script type="text/javascript" src="${resourcesFolderName}/AdditionalHandler.js"></script>	
+```
+
+
+
 ## Events in data handler
 
 You can extend Hype Data Magic by adding additional handlers. The handlers have to be defined along the Hype Events and are named pretty similiar. These are the events that are coverd by Hype Data Magic:
@@ -59,21 +76,27 @@ HypeDataMagic.addDataHandler('NAME', {
 });
 ```
 
-Here is a handler example using a subset of these callbacks to implement a fictional background color based on data called `sustainability`:
+Here is a handler example using a subset of these callbacks to implement a fictional background color based on data called `positive`:
 
 ``` javascript
-HypeDataMagic.addDataHandler('sustainability', {
+HypeDataMagic.addDataHandler('positive', {
 	DataMagicPrepareForDisplay: function (hypeDocument, element, event){
-		if (event.data){
-      if (event.data > 0) { 
-	      element.style.setProperty('background-color', 'green', 'important');
-      } else {
-        element.style.setProperty('background-color', 'red', 'important');
-      }
-	  }
+			if (!element.getAttribute('data-original-background-color')){
+				element.setAttribute('data-original-background-color', element.style.getPropertyValue('background-color'));
+			}
+			if (event.data >= 0) { 
+				element.style.setProperty('background-color', 'green', 'important');
+			} else {
+				element.style.setProperty('background-color', 'red', 'important');
+			}
 	},
 	DataMagicUnload: function (hypeDocument, element, event){
-       element.style.removeProperty ('background-color');
+		if (element.getAttribute('data-original-background-color')){
+			element.style.setProperty('background-color', element.getAttribute('data-original-background-color'));
+			element.style.removeAttribute('data-original-background-color');
+		} else {
+			element.style.removeProperty('background-color');
+		}
 	}
 });
 ```
