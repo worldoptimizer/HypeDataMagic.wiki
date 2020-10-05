@@ -1,1 +1,2 @@
-This wiki will serve as a place for tutorials on using Hype Data Magic.
+This wiki serves as a place for tutorials and documentatio on using Hype Data Magic. 
+Please pick a topic from the sidebar.
