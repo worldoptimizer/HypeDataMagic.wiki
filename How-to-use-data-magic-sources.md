@@ -39,3 +39,11 @@ This example assumes you are familiar with assign ing `data-magic-key` and group
 
 1. Create a group from some `data-magic-key` rectangles. Select the group on stage and goto the **Identity** panel
 2. Assign the `data-magic-branch` to the group set it to  `items[0]`. You should see the data containing Berlin. If you now add `data-magic-source` and set it to `spacejourney` the same branch an magic key is picked from the second data source we created initially
+
+## Use cases for sources
+
+The above example was set up to illustrate how we can switch a data source and hence had the same structur. In most cases data sources are more useful to:
+
+* store different sets or origins of data that should stay seperated
+* shortcut existing data structure into chunks for indexed access
+ 
