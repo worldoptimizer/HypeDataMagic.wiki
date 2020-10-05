@@ -32,7 +32,7 @@ HypeDataMagic.setData({
 This example assumes you are familiar with assign ing `data-magic-key` and grouping rectangles in Tumult Hype. Now we will explore the possiilities when using the `data-magic-source` option.
 
 
-![Screenshot-20201005-132930@2x.png](/Users/maxziebell/Nextcloud/Hype Repositories/HypeDataMagic.wiki/How-to-use-data-magic-sources.assets/Screenshot-20201005-132930@2x.png)
+![Screenshot-20201005-132930@2x.png](How-to-use-data-magic-sources.assets/Screenshot-20201005-132930@2x.png)
 
 
 
