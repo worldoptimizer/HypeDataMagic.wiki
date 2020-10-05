@@ -10,5 +10,3 @@
 
 **Advanced Topics**
 * [[Overide default behavior]]
-
-​	
