@@ -19,11 +19,11 @@ You can download a template to add your handler or just to look at the setup as 
 
 **Adding handler to the head section:**
 
-[HypeDataMagic-AddHandler-Head.hypetemplate.zip](HypeDataMagic-AddHandler-Head.hypetemplate.zip)
+[HypeDataMagic-AddHandler-Head.hypetemplate.zip](Templates/HypeDataMagic-AddHandler-Head.hypetemplate.zip)
 
 **Adding handler to an external file:**
 
-[HypeDataMagic-AddHandler-Resources.hypetemplate.zip](HypeDataMagic-AddHandler-Resources.hypetemplate.zip)
+[HypeDataMagic-AddHandler-Resources.hypetemplate.zip](Templates/HypeDataMagic-AddHandler-Resources.hypetemplate.zip)
 
 
 
