@@ -13,6 +13,18 @@ Here is the code section if you want to copy & paste it. Please adjust `Addition
 <script type="text/javascript" src="${resourcesFolderName}/AdditionalHandler.js"></script>	
 ```
 
+## Hype Templates
+
+You can download a template to add your handler or just to look at the setup as a blue print to get you started.
+
+**Adding handler to the head section:**
+
+[HypeDataMagic-AddHandler-Head.hypetemplate.zip](HypeDataMagic-AddHandler-Head.hypetemplate.zip)
+
+**Adding handler to an external file:**
+
+[HypeDataMagic-AddHandler-Resources.hypetemplate.zip](HypeDataMagic-AddHandler-Resources.hypetemplate.zip)
+
 
 
 ## Events in data handler
